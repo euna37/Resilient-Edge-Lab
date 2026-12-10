@@ -7,7 +7,7 @@ R1, R2, SW1
 ```
 ip domain name lab.local
 crypto key generate rsa modulus 2048
-username user1 privilege 15 secret <password>
+username user1 privilege 15 secret Skill39**
 line vty 0 4
 	login local
 	transport input ssh
