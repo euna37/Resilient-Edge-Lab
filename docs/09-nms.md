@@ -41,9 +41,9 @@ dpkg -i zabbix-release_latest_8.0+ubuntu26.04_all.deb
 apt update
 apt install -y zabbix-server-pgsql zabbix-frontend-php php-pgsql zabbix-apache-conf zabbix-sql-scripts zabbix-agent postgresql
 
-sudo -u postgres psql -c "CREATE USER <user> PASSWORD '<password>';"
-sudo -u postgres createdb -O <user> zabbix
-zcat /usr/share/zabbix/sql-scripts/postgresql/server.sql.gz | psql -h localhost -U <user> zabbix
+sudo -u postgres psql -c "CREATE USER user1 PASSWORD '<password>';"
+sudo -u postgres createdb -O user1 zabbix
+zcat /usr/share/zabbix/sql-scripts/postgresql/server.sql.gz | psql -h localhost -U user1 zabbix
 
 a2enmod proxy_fcgi setenvif
 a2enconf php8.5-fpm
@@ -54,7 +54,7 @@ systemctl enable zabbix-server zabbix-agent apache2 php8.5-fpm
 Zabbix 서버 (/etc/zabbix/zabbix_server.conf)
 
 ```
-DBUser=<user>
+DBUser=user1
 DBPassword=<password>
 ```
 

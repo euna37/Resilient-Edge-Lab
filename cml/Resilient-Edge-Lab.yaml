@@ -73,7 +73,7 @@ nodes:
           !\n!\n!\n!\n!\nlicense udi pid C8000V sn 9G5RRHAFNL2\nlicense boot level\
           \ network-advantage addon dna-advantage\nmemory free low-watermark processor\
           \ 166409\ndiagnostic bootup level minimal\n!\n!\nspanning-tree extend system-id\n\
-          !\n!\nusername <user> privilege 15 secret <password>\n\
+          !\n!\nusername user1 privilege 15 secret 9 $9$TC4n4RLXA1KAkE$NPnIB9UAX2SBvLWvad.0BULjpoypnrgzDHjUI9zkNr.\n\
           !\nredundancy\n!\n!\n!\n!\n!\n!\n!\n!\n!\ntrack 1 ip sla 1 reachability\n\
           !\nclass-map type inspect match-any IN-OUT-CLASS\n match protocol icmp\n\
           \ match protocol tcp\n match protocol udp\nclass-map match-any CRITICAL\n\
@@ -104,7 +104,7 @@ nodes:
           \ any eq snmp\n 40 permit udp any any eq syslog\nip sla 1\n icmp-echo 10.11.11.2\
           \ source-interface GigabitEthernet2\n  frequency 5\nip sla schedule 1 life\
           \ forever start-time now\nlogging host 192.168.10.20\nroute-map LP200 permit\
-          \ 10\n set local-preference 200\n!\nsnmp-server community <community> RO NMS-ONLY\n\
+          \ 10\n set local-preference 200\n!\nsnmp-server community LabRO RO NMS-ONLY\n\
           !\n!\n!\ncontrol-plane\n!\n!\nmgcp behavior rsip-range tgcp-only\nmgcp behavior\
           \ comedia-role none\nmgcp behavior comedia-check-media-src disable\nmgcp\
           \ behavior comedia-sdp-force disable\n!\nmgcp profile default\n!\n!\n!\n\
@@ -223,7 +223,7 @@ nodes:
           !\n!\n!\nlicense udi pid C8000V sn 912QA6EWL3R\nlicense boot level network-advantage\
           \ addon dna-advantage\nmemory free low-watermark processor 166409\ndiagnostic\
           \ bootup level minimal\n!\n!\nspanning-tree extend system-id\n!\n!\nusername\
-          \ <user> privilege 15 secret <password>\n\
+          \ user1 privilege 15 secret 9 $9$vlD7JZ9uUHrGkE$1uyY1eF4xNJwp6zGI44kHf0Uf6hTGoPTX49ToWt2qak\n\
           !\nredundancy\n!\n!\n!\n!\n!\n!\n!\n!\n!\nclass-map type inspect match-any\
           \ IN-OUT-CLASS\n match protocol icmp\n match protocol tcp\n match protocol\
           \ udp\nclass-map match-any CRITICAL\n match access-group name QOS-CRITICAL\n\
@@ -250,7 +250,7 @@ nodes:
           \ permit 192.168.10.20\n!\nip access-list extended QOS-CRITICAL\n 10 permit\
           \ icmp any any\n 20 permit tcp any any eq 22\n 30 permit udp any any eq\
           \ snmp\n 40 permit udp any any eq syslog\nlogging host 192.168.10.20\nsnmp-server\
-          \ community <community> RO NMS-ONLY\n!\n!\n!\ncontrol-plane\n!\n!\nmgcp behavior\
+          \ community LabRO RO NMS-ONLY\n!\n!\n!\ncontrol-plane\n!\n!\nmgcp behavior\
           \ rsip-range tgcp-only\nmgcp behavior comedia-role none\nmgcp behavior comedia-check-media-src\
           \ disable\nmgcp behavior comedia-sdp-force disable\n!\nmgcp profile default\n\
           !\n!\n!\n!\n!\n!\nline con 0\n exec-timeout 0 0\n logging synchronous\n\
@@ -623,7 +623,7 @@ nodes:
           spanning-tree mode rapid-pvst
           spanning-tree extend system-id
           !
-          username <user> privilege 15 secret <password>
+          username user1 privilege 15 secret 9 $9$WkoGXdFCymLQ4U$pwXbd/HWMbGRNoedRs6tKNeOSyzaXGarzAqjNGGT4l.
           !
           vlan internal allocation policy ascending
           !
@@ -663,7 +663,7 @@ nodes:
           !
           no logging btrace
           logging host 192.168.10.20
-          snmp-server community <community> RO NMS-ONLY
+          snmp-server community LabRO RO NMS-ONLY
           !
           !
           !

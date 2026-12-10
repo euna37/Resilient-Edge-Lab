@@ -7,14 +7,14 @@ R1, R2, SW1
 ```
 ip domain name lab.local
 crypto key generate rsa modulus 2048
-username <user> privilege 15 secret <password>
+username user1 privilege 15 secret <password>
 line vty 0 4
 	login local
 	transport input ssh
 
 ip access-list standard NMS-ONLY
 	permit 192.168.10.20
-snmp-server community <community> RO NMS-ONLY
+snmp-server community LabRO RO NMS-ONLY
 
 service timestamps log datetime msec localtime
 logging host 192.168.10.20
