@@ -1,0 +1,830 @@
+annotations: []
+smart_annotations: []
+nodes:
+  - boot_disk_size: null
+    configuration:
+      - name: iosxe_config.txt
+        content: "Building configuration...\n\nCurrent configuration : 7792 bytes\n\
+          !\n! Last configuration change at 07:59:17 KST Fri Dec 11 2026\n!\nversion\
+          \ 17.15\nservice timestamps debug datetime msec\nservice timestamps log\
+          \ datetime msec localtime\nplatform qfp utilization monitor load 80\nplatform\
+          \ sslvpn use-pd\nplatform console serial\n!\nhostname R1\n!\nboot-start-marker\n\
+          boot-end-marker\n!\n!\nno logging console\nno aaa new-model\nclock timezone\
+          \ KST 9 0\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\nno ip domain lookup\nip domain\
+          \ name lab.local\n!\n!\n!\nlogin on-success log\n!\n!\nsubscriber templating\n\
+          !\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\ncrypto pki trustpoint SLA-TrustPoint\n\
+          \ enrollment pkcs12\n revocation-check crl\n hash sha512\n!\ncrypto pki\
+          \ trustpoint TP-self-signed-2065779209\n enrollment selfsigned\n subject-name\
+          \ cn=IOS-Self-Signed-Certificate-2065779209\n revocation-check none\n rsakeypair\
+          \ TP-self-signed-2065779209\n hash sha512\n!\n!\ncrypto pki certificate\
+          \ chain SLA-TrustPoint\n certificate ca 01\n  30820321 30820209 A0030201\
+          \ 02020101 300D0609 2A864886 F70D0101 0B050030\n  32310E30 0C060355 040A1305\
+          \ 43697363 6F312030 1E060355 04031317 43697363\n  6F204C69 63656E73 696E6720\
+          \ 526F6F74 20434130 1E170D31 33303533 30313934\n  3834375A 170D3338 30353330\
+          \ 31393438 34375A30 32310E30 0C060355 040A1305\n  43697363 6F312030 1E060355\
+          \ 04031317 43697363 6F204C69 63656E73 696E6720\n  526F6F74 20434130 82012230\
+          \ 0D06092A 864886F7 0D010101 05000382 010F0030\n  82010A02 82010100 A6BCBD96\
+          \ 131E05F7 145EA72C 2CD686E6 17222EA1 F1EFF64D\n  CBB4C798 212AA147 C655D8D7\
+          \ 9471380D 8711441E 1AAF071A 9CAE6388 8A38E520\n  1C394D78 462EF239 C659F715\
+          \ B98C0A59 5BBB5CBD 0CFEBEA3 700A8BF7 D8F256EE\n  4AA4E80D DB6FD1C9 60B1FD18\
+          \ FFC69C96 6FA68957 A2617DE7 104FDC5F EA2956AC\n  7390A3EB 2B5436AD C847A2C5\
+          \ DAB553EB 69A9A535 58E9F3E3 C0BD23CF 58BD7188\n  68E69491 20F320E7 948E71D7\
+          \ AE3BCC84 F10684C7 4BC8E00F 539BA42B 42C68BB7\n  C7479096 B4CB2D62 EA2F505D\
+          \ C7B062A4 6811D95B E8250FC4 5D5D5FB8 8F27D191\n  C55F0D76 61F9A4CD 3D992327\
+          \ A8BB03BD 4E6D7069 7CBADF8B DF5F4368 95135E44\n  DFC7C6CF 04DD7FD1 02030100\
+          \ 01A34230 40300E06 03551D0F 0101FF04 04030201\n  06300F06 03551D13 0101FF04\
+          \ 05300301 01FF301D 0603551D 0E041604 1449DC85\n  4B3D31E5 1B3E6A17 606AF333\
+          \ 3D3B4C73 E8300D06 092A8648 86F70D01 010B0500\n  03820101 00507F24 D3932A66\
+          \ 86025D9F E838AE5C 6D4DF6B0 49631C78 240DA905\n  604EDCDE FF4FED2B 77FC460E\
+          \ CD636FDB DD44681E 3A5673AB 9093D3B1 6C9E3D8B\n  D98987BF E40CBD9E 1AECA0C2\
+          \ 2189BB5C 8FA85686 CD98B646 5575B146 8DFC66A8\n  467A3DF4 4D565700 6ADF0F0D\
+          \ CF835015 3C04FF7C 21E878AC 11BA9CD2 55A9232C\n  7CA7B7E6 C1AF74F6 152E99B7\
+          \ B1FCF9BB E973DE7F 5BDDEB86 C71E3B49 1765308B\n  5FB0DA06 B92AFE7F 494E8A9E\
+          \ 07B85737 F3A58BE1 1A48A229 C37C1E69 39F08678\n  80DDCD16 D6BACECA EEBC7CF9\
+          \ 8428787B 35202CDC 60E4616A B623CDBD 230E3AFB\n  418616A9 4093E049 4D10AB75\
+          \ 27E86F73 932E35B5 8862FDAE 0275156F 719BB2F0\n  D697DF7F 28\n  \tquit\n\
+          crypto pki certificate chain TP-self-signed-2065779209\n certificate self-signed\
+          \ 01\n  30820330 30820218 A0030201 02020101 300D0609 2A864886 F70D0101 0D050030\n\
+          \  31312F30 2D060355 04030C26 494F532D 53656C66 2D536967 6E65642D 43657274\n\
+          \  69666963 6174652D 32303635 37373932 3039301E 170D3236 31323130 31303338\n\
+          \  35395A17 0D333631 32303931 30333835 395A3031 312F302D 06035504 030C2649\n\
+          \  4F532D53 656C662D 5369676E 65642D43 65727469 66696361 74652D32 30363537\n\
+          \  37393230 39308201 22300D06 092A8648 86F70D01 01010500 0382010F 00308201\n\
+          \  0A028201 0100A904 97783CA7 E1FD9D6B 24057BB5 CE7921B6 A6D18BD1 EF206519\n\
+          \  32803155 B3D0ECFC EDDDA100 EFC873AB BC941494 E7867C70 7EA873DA 4BE6F390\n\
+          \  AD89A28D FFB51C85 D562A1BE 4415D3A5 1E571D24 77B9F9D7 0957112B 4F3D9307\n\
+          \  5922BFBE 358126EC 32C0DA0F E48FDD27 AFC1CFFE F7D7CA73 06A0FB9A F6E00E37\n\
+          \  8F3D4AA9 FDA8BD79 757327D6 43923960 B1AE7E6A 63DA9684 E805F8D8 1DC5F609\n\
+          \  E554A856 03F9F018 C61333C4 E06D47F0 EE2DE08E C107F80B 7EA40E06 3FB06506\n\
+          \  C33ABEF6 22752564 B43B4BFB 26CCB52C 629C1849 32BA8FF4 A80DC94D 0FEA30AA\n\
+          \  55B52B2E 087A9A38 E4AAB121 F0F5BD52 A5EB43A3 E1E5C682 14E6FFA6 41412CF1\n\
+          \  957034E9 DD970203 010001A3 53305130 1D060355 1D0E0416 0414F325 9858B205\n\
+          \  0040134A CAEF6C42 7589A735 8596301F 0603551D 23041830 168014F3 259858B2\n\
+          \  05004013 4ACAEF6C 427589A7 35859630 0F060355 1D130101 FF040530 030101FF\n\
+          \  300D0609 2A864886 F70D0101 0D050003 82010100 4CCE7BBA B06838D3 81905ACA\n\
+          \  8CA3E63B 399BA26E 8E1E1C27 D0081DD0 993D218C E8C631B6 D72C4414 FC35B2F6\n\
+          \  69F07F94 A9F71E4E 4F625425 0469B4C0 7E998751 6E08F285 DA2E3F88 DDB13A22\n\
+          \  EF266464 063A2F50 7DEFD5BC 7FB18C4A 5B4498A6 FB6ED8FD ED63A102 8795CEA5\n\
+          \  C2DA35FC 37AD86DA E1112A2C 8E73D4FD 1E7699D2 2EABAC62 369EC61E 2B03DAAE\n\
+          \  DE661E6C FE9E14B0 62E4333A D5B72105 A58F3B27 C5B031F5 B9DBAD7E 0BF52F4B\n\
+          \  5BB41F97 587BEC04 CFA8A026 3EE6CE99 5FEEF737 C6DF2E35 590E513E AFAD9846\n\
+          \  37B27090 B94BA82F F7C2434E B466F73A 4A86D852 47960743 404A6ADA 391C77BD\n\
+          \  42BE1EC7 13289397 576FC238 9C40AD8F F6F4FD2A\n  \tquit\n!\n!\n!\n!\n\
+          !\n!\n!\n!\n!\nlicense udi pid C8000V sn 9G5RRHAFNL2\nlicense boot level\
+          \ network-advantage addon dna-advantage\nmemory free low-watermark processor\
+          \ 166409\ndiagnostic bootup level minimal\n!\n!\nspanning-tree extend system-id\n\
+          !\n!\nusername <user> privilege 15 secret <password>\n\
+          !\nredundancy\n!\n!\n!\n!\n!\n!\n!\n!\n!\ntrack 1 ip sla 1 reachability\n\
+          !\nclass-map type inspect match-any IN-OUT-CLASS\n match protocol icmp\n\
+          \ match protocol tcp\n match protocol udp\nclass-map match-any CRITICAL\n\
+          \ match access-group name QOS-CRITICAL\n!\npolicy-map QOS-CHILD\n class\
+          \ CRITICAL\n  priority percent 20\n class class-default\n  fair-queue\n\
+          policy-map WAN-OUT\n class class-default\n  shape average 10000000\n  service-policy\
+          \ QOS-CHILD\npolicy-map type inspect IN-OUT-POLICY\n class type inspect\
+          \ IN-OUT-CLASS\n  inspect\n class class-default\n  drop\n!\nzone security\
+          \ INSIDE\nzone security OUTSIDE\nzone-pair security IN-OUT source INSIDE\
+          \ destination OUTSIDE\n service-policy type inspect IN-OUT-POLICY\n!\n!\n\
+          !\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\ninterface GigabitEthernet1\n\
+          \ ip address 192.168.10.252 255.255.255.0\n ip nat inside\n zone-member\
+          \ security INSIDE\n standby version 2\n standby 10 ip 192.168.10.254\n standby\
+          \ 10 priority 110\n standby 10 preempt\n standby 10 track 1 decrement 20\n\
+          \ negotiation auto\n!\ninterface GigabitEthernet2\n ip address 10.1.1.2\
+          \ 255.255.255.0\n ip nat outside\n zone-member security OUTSIDE\n negotiation\
+          \ auto\n service-policy output WAN-OUT\n!\ninterface GigabitEthernet3\n\
+          \ no ip address\n shutdown\n negotiation auto\n!\ninterface GigabitEthernet4\n\
+          \ no ip address\n shutdown\n negotiation auto\n!\nrouter bgp 65001\n bgp\
+          \ log-neighbor-changes\n neighbor 10.1.1.1 remote-as 100\n neighbor 10.1.1.1\
+          \ route-map LP200 in\n neighbor 192.168.10.253 remote-as 65001\n neighbor\
+          \ 192.168.10.253 next-hop-self\n!\nip forward-protocol nd\n!\nno ip http\
+          \ server\nip http secure-server\nip nat inside source list NAT-LAN interface\
+          \ GigabitEthernet2 overload\nip ssh bulk-mode 131072\n!\nip access-list\
+          \ standard NAT-LAN\n 10 permit 192.168.10.0 0.0.0.255\nip access-list standard\
+          \ NMS-ONLY\n 10 permit 192.168.10.20\n!\nip access-list extended QOS-CRITICAL\n\
+          \ 10 permit icmp any any\n 20 permit tcp any any eq 22\n 30 permit udp any\
+          \ any eq snmp\n 40 permit udp any any eq syslog\nip sla 1\n icmp-echo 10.11.11.2\
+          \ source-interface GigabitEthernet2\n  frequency 5\nip sla schedule 1 life\
+          \ forever start-time now\nlogging host 192.168.10.20\nroute-map LP200 permit\
+          \ 10\n set local-preference 200\n!\nsnmp-server community <community> RO NMS-ONLY\n\
+          !\n!\n!\ncontrol-plane\n!\n!\nmgcp behavior rsip-range tgcp-only\nmgcp behavior\
+          \ comedia-role none\nmgcp behavior comedia-check-media-src disable\nmgcp\
+          \ behavior comedia-sdp-force disable\n!\nmgcp profile default\n!\n!\n!\n\
+          !\n!\n!\nline con 0\n exec-timeout 0 0\n logging synchronous\n stopbits\
+          \ 1\nline aux 0\nline vty 0\n exec-timeout 0 0\n login local\n transport\
+          \ input ssh\nline vty 1\n exec-timeout 0 0\n login local\n length 0\n transport\
+          \ input ssh\nline vty 2 4\n exec-timeout 0 0\n login local\n transport input\
+          \ ssh\n!\n!\n!\n!\n!\n!\n!\nend"
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n0
+    image_definition: null
+    label: R1
+    node_definition: cat8000v
+    parameters: {}
+    ram: null
+    tags: []
+    x: 0
+    y: -280
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet1
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet2
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet3
+        mac_address: null
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet4
+        mac_address: null
+        slot: 3
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: iosxe_config.txt
+        content: "Building configuration...\n\nCurrent configuration : 7476 bytes\n\
+          !\n! Last configuration change at 07:59:19 KST Fri Dec 11 2026\n!\nversion\
+          \ 17.15\nservice timestamps debug datetime msec\nservice timestamps log\
+          \ datetime msec localtime\nplatform qfp utilization monitor load 80\nplatform\
+          \ sslvpn use-pd\nplatform console serial\n!\nhostname R2\n!\nboot-start-marker\n\
+          boot-end-marker\n!\n!\nno logging console\nno aaa new-model\nclock timezone\
+          \ KST 9 0\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\nno ip domain lookup\nip domain\
+          \ name lab.local\n!\n!\n!\nlogin on-success log\n!\n!\nsubscriber templating\n\
+          !\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\ncrypto pki trustpoint SLA-TrustPoint\n\
+          \ enrollment pkcs12\n revocation-check crl\n hash sha512\n!\ncrypto pki\
+          \ trustpoint TP-self-signed-598200978\n enrollment selfsigned\n subject-name\
+          \ cn=IOS-Self-Signed-Certificate-598200978\n revocation-check none\n rsakeypair\
+          \ TP-self-signed-598200978\n hash sha512\n!\n!\ncrypto pki certificate chain\
+          \ SLA-TrustPoint\n certificate ca 01\n  30820321 30820209 A0030201 02020101\
+          \ 300D0609 2A864886 F70D0101 0B050030\n  32310E30 0C060355 040A1305 43697363\
+          \ 6F312030 1E060355 04031317 43697363\n  6F204C69 63656E73 696E6720 526F6F74\
+          \ 20434130 1E170D31 33303533 30313934\n  3834375A 170D3338 30353330 31393438\
+          \ 34375A30 32310E30 0C060355 040A1305\n  43697363 6F312030 1E060355 04031317\
+          \ 43697363 6F204C69 63656E73 696E6720\n  526F6F74 20434130 82012230 0D06092A\
+          \ 864886F7 0D010101 05000382 010F0030\n  82010A02 82010100 A6BCBD96 131E05F7\
+          \ 145EA72C 2CD686E6 17222EA1 F1EFF64D\n  CBB4C798 212AA147 C655D8D7 9471380D\
+          \ 8711441E 1AAF071A 9CAE6388 8A38E520\n  1C394D78 462EF239 C659F715 B98C0A59\
+          \ 5BBB5CBD 0CFEBEA3 700A8BF7 D8F256EE\n  4AA4E80D DB6FD1C9 60B1FD18 FFC69C96\
+          \ 6FA68957 A2617DE7 104FDC5F EA2956AC\n  7390A3EB 2B5436AD C847A2C5 DAB553EB\
+          \ 69A9A535 58E9F3E3 C0BD23CF 58BD7188\n  68E69491 20F320E7 948E71D7 AE3BCC84\
+          \ F10684C7 4BC8E00F 539BA42B 42C68BB7\n  C7479096 B4CB2D62 EA2F505D C7B062A4\
+          \ 6811D95B E8250FC4 5D5D5FB8 8F27D191\n  C55F0D76 61F9A4CD 3D992327 A8BB03BD\
+          \ 4E6D7069 7CBADF8B DF5F4368 95135E44\n  DFC7C6CF 04DD7FD1 02030100 01A34230\
+          \ 40300E06 03551D0F 0101FF04 04030201\n  06300F06 03551D13 0101FF04 05300301\
+          \ 01FF301D 0603551D 0E041604 1449DC85\n  4B3D31E5 1B3E6A17 606AF333 3D3B4C73\
+          \ E8300D06 092A8648 86F70D01 010B0500\n  03820101 00507F24 D3932A66 86025D9F\
+          \ E838AE5C 6D4DF6B0 49631C78 240DA905\n  604EDCDE FF4FED2B 77FC460E CD636FDB\
+          \ DD44681E 3A5673AB 9093D3B1 6C9E3D8B\n  D98987BF E40CBD9E 1AECA0C2 2189BB5C\
+          \ 8FA85686 CD98B646 5575B146 8DFC66A8\n  467A3DF4 4D565700 6ADF0F0D CF835015\
+          \ 3C04FF7C 21E878AC 11BA9CD2 55A9232C\n  7CA7B7E6 C1AF74F6 152E99B7 B1FCF9BB\
+          \ E973DE7F 5BDDEB86 C71E3B49 1765308B\n  5FB0DA06 B92AFE7F 494E8A9E 07B85737\
+          \ F3A58BE1 1A48A229 C37C1E69 39F08678\n  80DDCD16 D6BACECA EEBC7CF9 8428787B\
+          \ 35202CDC 60E4616A B623CDBD 230E3AFB\n  418616A9 4093E049 4D10AB75 27E86F73\
+          \ 932E35B5 8862FDAE 0275156F 719BB2F0\n  D697DF7F 28\n  \tquit\ncrypto pki\
+          \ certificate chain TP-self-signed-598200978\n certificate self-signed 01\n\
+          \  3082032E 30820216 A0030201 02020101 300D0609 2A864886 F70D0101 0D050030\n\
+          \  30312E30 2C060355 04030C25 494F532D 53656C66 2D536967 6E65642D 43657274\n\
+          \  69666963 6174652D 35393832 30303937 38301E17 0D323631 32313031 30333835\n\
+          \  345A170D 33363132 30393130 33383534 5A303031 2E302C06 03550403 0C25494F\n\
+          \  532D5365 6C662D53 69676E65 642D4365 72746966 69636174 652D3539 38323030\n\
+          \  39373830 82012230 0D06092A 864886F7 0D010101 05000382 010F0030 82010A02\n\
+          \  82010100 CD13D4BC 24433876 242AAE6B FF59D71D B4DDAA0E 95B85BA6 90F72C99\n\
+          \  B3D4F59C 1E69A011 5DA41DA1 41AF6CCB A76445D4 B316B7CD 0702EBC1 1ED249A0\n\
+          \  3A7D5651 DA6D01F9 5B7D3FF7 72EE7741 F3CB10BA 2CCCAF04 56766FC3 C3D489A6\n\
+          \  39CFDC0A 527FF718 DDEACC8D D5598722 40820628 2DE722F9 6B1EFE48 2162E443\n\
+          \  6CE1BE9B 2FF42B44 99494728 BC4DC607 EE453D91 C3A16C57 778819D6 2634148F\n\
+          \  C5B2475A D13C451E 4A4B91DE F1D0F9E3 14AC93B9 81A7E33F 6F5631D0 9113ADCB\n\
+          \  856E98BD 155D1756 17EB0A53 C640DFED 8277C4EA E1F9377E EB50A3E9 13E35F23\n\
+          \  86C970CA C0EF8E6B 4EFA552E 42C9412C D2F3F23C B6AECD48 7459CB3C 10DA528D\n\
+          \  8774423B 02030100 01A35330 51301D06 03551D0E 04160414 48DC9328 EEFA6368\n\
+          \  A6B6FE24 BAFCB927 780488B8 301F0603 551D2304 18301680 1448DC93 28EEFA63\n\
+          \  68A6B6FE 24BAFCB9 27780488 B8300F06 03551D13 0101FF04 05300301 01FF300D\n\
+          \  06092A86 4886F70D 01010D05 00038201 0100CB0F 1CDDE2B9 B530E2FD 9A284D51\n\
+          \  62E07FD2 C84FFFC6 1058E2AC B3071A09 5E379B08 D99E25D6 49BF78A7 AA9EBB60\n\
+          \  AF4BCFD9 F4D4C882 BBE8845D 5668ECB0 07127C70 7235F615 2D7A2346 B0498FF6\n\
+          \  13FAC6F9 E2D34E23 97C62C65 3BFCEC2A 42E5ED64 D2AE3DE0 AF2FEADC 31E2A4FA\n\
+          \  790509CD 622B42C6 1B112E96 D207004C B9A75218 78263683 98CFAFAA 4ED18D55\n\
+          \  78B32B88 D0AE8A75 FC622BAF CF96515E 97BD506D 3D2BC62E 5E7E3CCA A7FD1F7C\n\
+          \  19B8F2AA 7D18BD17 C105D96D 0263D957 B906645D 6AAC34C1 3437AE54 E5D8E3A7\n\
+          \  492B28D0 21B91BEE C1D9AF90 20A7886B C9DC9A13 E91FF37E 8D1680BD 534F9F54\n\
+          \  4926BA4D 57072CEF 60E8A7F6 174968AC 0992\n  \tquit\n!\n!\n!\n!\n!\n!\n\
+          !\n!\n!\nlicense udi pid C8000V sn 912QA6EWL3R\nlicense boot level network-advantage\
+          \ addon dna-advantage\nmemory free low-watermark processor 166409\ndiagnostic\
+          \ bootup level minimal\n!\n!\nspanning-tree extend system-id\n!\n!\nusername\
+          \ <user> privilege 15 secret <password>\n\
+          !\nredundancy\n!\n!\n!\n!\n!\n!\n!\n!\n!\nclass-map type inspect match-any\
+          \ IN-OUT-CLASS\n match protocol icmp\n match protocol tcp\n match protocol\
+          \ udp\nclass-map match-any CRITICAL\n match access-group name QOS-CRITICAL\n\
+          !\npolicy-map QOS-CHILD\n class CRITICAL\n  priority percent 20\n class\
+          \ class-default\n  fair-queue\npolicy-map WAN-OUT\n class class-default\n\
+          \  shape average 10000000\n  service-policy QOS-CHILD\npolicy-map type inspect\
+          \ IN-OUT-POLICY\n class type inspect IN-OUT-CLASS\n  inspect\n class class-default\n\
+          \  drop\n!\nzone security INSIDE\nzone security OUTSIDE\nzone-pair security\
+          \ IN-OUT source INSIDE destination OUTSIDE\n service-policy type inspect\
+          \ IN-OUT-POLICY\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n\
+          interface GigabitEthernet1\n ip address 192.168.10.253 255.255.255.0\n ip\
+          \ nat inside\n zone-member security INSIDE\n standby version 2\n standby\
+          \ 10 ip 192.168.10.254\n standby 10 preempt\n negotiation auto\n!\ninterface\
+          \ GigabitEthernet2\n ip address 10.2.2.2 255.255.255.0\n ip nat outside\n\
+          \ zone-member security OUTSIDE\n negotiation auto\n service-policy output\
+          \ WAN-OUT\n!\ninterface GigabitEthernet3\n no ip address\n shutdown\n negotiation\
+          \ auto\n!\ninterface GigabitEthernet4\n no ip address\n shutdown\n negotiation\
+          \ auto\n!\nrouter bgp 65001\n bgp log-neighbor-changes\n neighbor 10.2.2.1\
+          \ remote-as 200\n neighbor 192.168.10.252 remote-as 65001\n neighbor 192.168.10.252\
+          \ next-hop-self\n!\nip forward-protocol nd\n!\nno ip http server\nip http\
+          \ secure-server\nip nat inside source list NAT-LAN interface GigabitEthernet2\
+          \ overload\nip ssh bulk-mode 131072\n!\nip access-list standard NAT-LAN\n\
+          \ 10 permit 192.168.10.0 0.0.0.255\nip access-list standard NMS-ONLY\n 10\
+          \ permit 192.168.10.20\n!\nip access-list extended QOS-CRITICAL\n 10 permit\
+          \ icmp any any\n 20 permit tcp any any eq 22\n 30 permit udp any any eq\
+          \ snmp\n 40 permit udp any any eq syslog\nlogging host 192.168.10.20\nsnmp-server\
+          \ community <community> RO NMS-ONLY\n!\n!\n!\ncontrol-plane\n!\n!\nmgcp behavior\
+          \ rsip-range tgcp-only\nmgcp behavior comedia-role none\nmgcp behavior comedia-check-media-src\
+          \ disable\nmgcp behavior comedia-sdp-force disable\n!\nmgcp profile default\n\
+          !\n!\n!\n!\n!\n!\nline con 0\n exec-timeout 0 0\n logging synchronous\n\
+          \ stopbits 1\nline aux 0\nline vty 0\n exec-timeout 0 0\n login local\n\
+          \ transport input ssh\nline vty 1\n exec-timeout 0 0\n login local\n length\
+          \ 0\n transport input ssh\nline vty 2 4\n exec-timeout 0 0\n login local\n\
+          \ transport input ssh\n!\n!\n!\n!\n!\n!\n!\nend"
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n1
+    image_definition: null
+    label: R2
+    node_definition: cat8000v
+    parameters: {}
+    ram: null
+    tags: []
+    x: 0
+    y: -40
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet1
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet2
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet3
+        mac_address: null
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet4
+        mac_address: null
+        slot: 3
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: iosxe_config.txt
+        content: "Building configuration...\n\nCurrent configuration : 3434 bytes\n\
+          !\n! Last configuration change at 07:59:20 KST Fri Dec 11 2026\n!\nversion\
+          \ 17.15\nservice timestamps debug datetime msec\nservice timestamps log\
+          \ datetime msec\nplatform qfp utilization monitor load 80\nplatform sslvpn\
+          \ use-pd\nplatform console serial\n!\nhostname ISP1\n!\nboot-start-marker\n\
+          boot-end-marker\n!\n!\nno logging console\nno aaa new-model\nclock timezone\
+          \ KST 9 0\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\nno ip domain lookup\n!\n\
+          !\n!\nlogin on-success log\n!\n!\nsubscriber templating\n!\n!\n!\ncrypto\
+          \ pki trustpoint SLA-TrustPoint\n enrollment pkcs12\n revocation-check crl\n\
+          \ hash sha512\n!\n!\ncrypto pki certificate chain SLA-TrustPoint\n certificate\
+          \ ca 01\n  30820321 30820209 A0030201 02020101 300D0609 2A864886 F70D0101\
+          \ 0B050030\n  32310E30 0C060355 040A1305 43697363 6F312030 1E060355 04031317\
+          \ 43697363\n  6F204C69 63656E73 696E6720 526F6F74 20434130 1E170D31 33303533\
+          \ 30313934\n  3834375A 170D3338 30353330 31393438 34375A30 32310E30 0C060355\
+          \ 040A1305\n  43697363 6F312030 1E060355 04031317 43697363 6F204C69 63656E73\
+          \ 696E6720\n  526F6F74 20434130 82012230 0D06092A 864886F7 0D010101 05000382\
+          \ 010F0030\n  82010A02 82010100 A6BCBD96 131E05F7 145EA72C 2CD686E6 17222EA1\
+          \ F1EFF64D\n  CBB4C798 212AA147 C655D8D7 9471380D 8711441E 1AAF071A 9CAE6388\
+          \ 8A38E520\n  1C394D78 462EF239 C659F715 B98C0A59 5BBB5CBD 0CFEBEA3 700A8BF7\
+          \ D8F256EE\n  4AA4E80D DB6FD1C9 60B1FD18 FFC69C96 6FA68957 A2617DE7 104FDC5F\
+          \ EA2956AC\n  7390A3EB 2B5436AD C847A2C5 DAB553EB 69A9A535 58E9F3E3 C0BD23CF\
+          \ 58BD7188\n  68E69491 20F320E7 948E71D7 AE3BCC84 F10684C7 4BC8E00F 539BA42B\
+          \ 42C68BB7\n  C7479096 B4CB2D62 EA2F505D C7B062A4 6811D95B E8250FC4 5D5D5FB8\
+          \ 8F27D191\n  C55F0D76 61F9A4CD 3D992327 A8BB03BD 4E6D7069 7CBADF8B DF5F4368\
+          \ 95135E44\n  DFC7C6CF 04DD7FD1 02030100 01A34230 40300E06 03551D0F 0101FF04\
+          \ 04030201\n  06300F06 03551D13 0101FF04 05300301 01FF301D 0603551D 0E041604\
+          \ 1449DC85\n  4B3D31E5 1B3E6A17 606AF333 3D3B4C73 E8300D06 092A8648 86F70D01\
+          \ 010B0500\n  03820101 00507F24 D3932A66 86025D9F E838AE5C 6D4DF6B0 49631C78\
+          \ 240DA905\n  604EDCDE FF4FED2B 77FC460E CD636FDB DD44681E 3A5673AB 9093D3B1\
+          \ 6C9E3D8B\n  D98987BF E40CBD9E 1AECA0C2 2189BB5C 8FA85686 CD98B646 5575B146\
+          \ 8DFC66A8\n  467A3DF4 4D565700 6ADF0F0D CF835015 3C04FF7C 21E878AC 11BA9CD2\
+          \ 55A9232C\n  7CA7B7E6 C1AF74F6 152E99B7 B1FCF9BB E973DE7F 5BDDEB86 C71E3B49\
+          \ 1765308B\n  5FB0DA06 B92AFE7F 494E8A9E 07B85737 F3A58BE1 1A48A229 C37C1E69\
+          \ 39F08678\n  80DDCD16 D6BACECA EEBC7CF9 8428787B 35202CDC 60E4616A B623CDBD\
+          \ 230E3AFB\n  418616A9 4093E049 4D10AB75 27E86F73 932E35B5 8862FDAE 0275156F\
+          \ 719BB2F0\n  D697DF7F 28\n  \tquit\n!\n!\nlicense udi pid C8000V sn 9P11JHTTUI0\n\
+          memory free low-watermark processor 166409\ndiagnostic bootup level minimal\n\
+          !\n!\n!\n!\nredundancy\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\ninterface GigabitEthernet1\n\
+          \ ip address 10.1.1.1 255.255.255.0\n negotiation auto\n!\ninterface GigabitEthernet2\n\
+          \ ip address 10.11.11.1 255.255.255.0\n negotiation auto\n!\ninterface GigabitEthernet3\n\
+          \ no ip address\n shutdown\n negotiation auto\n!\ninterface GigabitEthernet4\n\
+          \ no ip address\n shutdown\n negotiation auto\n!\nrouter bgp 100\n bgp log-neighbor-changes\n\
+          \ network 10.1.1.0 mask 255.255.255.0\n network 10.11.11.0 mask 255.255.255.0\n\
+          \ neighbor 10.1.1.2 remote-as 65001\n neighbor 10.11.11.2 remote-as 300\n\
+          !\nip forward-protocol nd\n!\nno ip http server\nip http secure-server\n\
+          ip ssh bulk-mode 131072\n!\n!\n!\ncontrol-plane\n!\n!\nline con 0\n exec-timeout\
+          \ 0 0\n logging synchronous\n stopbits 1\nline aux 0\nline vty 0 4\n exec-timeout\
+          \ 0 0\n login\n transport input ssh\n!\n!\n!\n!\n!\n!\n!\nend"
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n2
+    image_definition: null
+    label: ISP1
+    node_definition: cat8000v
+    parameters: {}
+    ram: null
+    tags: []
+    x: 280
+    y: -280
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet1
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet2
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet3
+        mac_address: null
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet4
+        mac_address: null
+        slot: 3
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: iosxe_config.txt
+        content: "Building configuration...\n\nCurrent configuration : 3434 bytes\n\
+          !\n! Last configuration change at 07:59:21 KST Fri Dec 11 2026\n!\nversion\
+          \ 17.15\nservice timestamps debug datetime msec\nservice timestamps log\
+          \ datetime msec\nplatform qfp utilization monitor load 80\nplatform sslvpn\
+          \ use-pd\nplatform console serial\n!\nhostname ISP2\n!\nboot-start-marker\n\
+          boot-end-marker\n!\n!\nno logging console\nno aaa new-model\nclock timezone\
+          \ KST 9 0\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\nno ip domain lookup\n!\n\
+          !\n!\nlogin on-success log\n!\n!\nsubscriber templating\n!\n!\n!\ncrypto\
+          \ pki trustpoint SLA-TrustPoint\n enrollment pkcs12\n revocation-check crl\n\
+          \ hash sha512\n!\n!\ncrypto pki certificate chain SLA-TrustPoint\n certificate\
+          \ ca 01\n  30820321 30820209 A0030201 02020101 300D0609 2A864886 F70D0101\
+          \ 0B050030\n  32310E30 0C060355 040A1305 43697363 6F312030 1E060355 04031317\
+          \ 43697363\n  6F204C69 63656E73 696E6720 526F6F74 20434130 1E170D31 33303533\
+          \ 30313934\n  3834375A 170D3338 30353330 31393438 34375A30 32310E30 0C060355\
+          \ 040A1305\n  43697363 6F312030 1E060355 04031317 43697363 6F204C69 63656E73\
+          \ 696E6720\n  526F6F74 20434130 82012230 0D06092A 864886F7 0D010101 05000382\
+          \ 010F0030\n  82010A02 82010100 A6BCBD96 131E05F7 145EA72C 2CD686E6 17222EA1\
+          \ F1EFF64D\n  CBB4C798 212AA147 C655D8D7 9471380D 8711441E 1AAF071A 9CAE6388\
+          \ 8A38E520\n  1C394D78 462EF239 C659F715 B98C0A59 5BBB5CBD 0CFEBEA3 700A8BF7\
+          \ D8F256EE\n  4AA4E80D DB6FD1C9 60B1FD18 FFC69C96 6FA68957 A2617DE7 104FDC5F\
+          \ EA2956AC\n  7390A3EB 2B5436AD C847A2C5 DAB553EB 69A9A535 58E9F3E3 C0BD23CF\
+          \ 58BD7188\n  68E69491 20F320E7 948E71D7 AE3BCC84 F10684C7 4BC8E00F 539BA42B\
+          \ 42C68BB7\n  C7479096 B4CB2D62 EA2F505D C7B062A4 6811D95B E8250FC4 5D5D5FB8\
+          \ 8F27D191\n  C55F0D76 61F9A4CD 3D992327 A8BB03BD 4E6D7069 7CBADF8B DF5F4368\
+          \ 95135E44\n  DFC7C6CF 04DD7FD1 02030100 01A34230 40300E06 03551D0F 0101FF04\
+          \ 04030201\n  06300F06 03551D13 0101FF04 05300301 01FF301D 0603551D 0E041604\
+          \ 1449DC85\n  4B3D31E5 1B3E6A17 606AF333 3D3B4C73 E8300D06 092A8648 86F70D01\
+          \ 010B0500\n  03820101 00507F24 D3932A66 86025D9F E838AE5C 6D4DF6B0 49631C78\
+          \ 240DA905\n  604EDCDE FF4FED2B 77FC460E CD636FDB DD44681E 3A5673AB 9093D3B1\
+          \ 6C9E3D8B\n  D98987BF E40CBD9E 1AECA0C2 2189BB5C 8FA85686 CD98B646 5575B146\
+          \ 8DFC66A8\n  467A3DF4 4D565700 6ADF0F0D CF835015 3C04FF7C 21E878AC 11BA9CD2\
+          \ 55A9232C\n  7CA7B7E6 C1AF74F6 152E99B7 B1FCF9BB E973DE7F 5BDDEB86 C71E3B49\
+          \ 1765308B\n  5FB0DA06 B92AFE7F 494E8A9E 07B85737 F3A58BE1 1A48A229 C37C1E69\
+          \ 39F08678\n  80DDCD16 D6BACECA EEBC7CF9 8428787B 35202CDC 60E4616A B623CDBD\
+          \ 230E3AFB\n  418616A9 4093E049 4D10AB75 27E86F73 932E35B5 8862FDAE 0275156F\
+          \ 719BB2F0\n  D697DF7F 28\n  \tquit\n!\n!\nlicense udi pid C8000V sn 9YSE16HHUN1\n\
+          memory free low-watermark processor 166409\ndiagnostic bootup level minimal\n\
+          !\n!\n!\n!\nredundancy\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\ninterface GigabitEthernet1\n\
+          \ ip address 10.2.2.1 255.255.255.0\n negotiation auto\n!\ninterface GigabitEthernet2\n\
+          \ ip address 10.22.22.1 255.255.255.0\n negotiation auto\n!\ninterface GigabitEthernet3\n\
+          \ no ip address\n shutdown\n negotiation auto\n!\ninterface GigabitEthernet4\n\
+          \ no ip address\n shutdown\n negotiation auto\n!\nrouter bgp 200\n bgp log-neighbor-changes\n\
+          \ network 10.2.2.0 mask 255.255.255.0\n network 10.22.22.0 mask 255.255.255.0\n\
+          \ neighbor 10.2.2.2 remote-as 65001\n neighbor 10.22.22.2 remote-as 300\n\
+          !\nip forward-protocol nd\n!\nno ip http server\nip http secure-server\n\
+          ip ssh bulk-mode 131072\n!\n!\n!\ncontrol-plane\n!\n!\nline con 0\n exec-timeout\
+          \ 0 0\n logging synchronous\n stopbits 1\nline aux 0\nline vty 0 4\n exec-timeout\
+          \ 0 0\n login\n transport input ssh\n!\n!\n!\n!\n!\n!\n!\nend"
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n3
+    image_definition: null
+    label: ISP2
+    node_definition: cat8000v
+    parameters: {}
+    ram: null
+    tags: []
+    x: 280
+    y: -40
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet1
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet2
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet3
+        mac_address: null
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet4
+        mac_address: null
+        slot: 3
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: iosxe_config.txt
+        content: "Building configuration...\n\nCurrent configuration : 3442 bytes\n\
+          !\n! Last configuration change at 07:59:23 KST Fri Dec 11 2026\n!\nversion\
+          \ 17.15\nservice timestamps debug datetime msec\nservice timestamps log\
+          \ datetime msec\nplatform qfp utilization monitor load 80\nplatform sslvpn\
+          \ use-pd\nplatform console serial\n!\nhostname INTERNET\n!\nboot-start-marker\n\
+          boot-end-marker\n!\n!\nno logging console\nno aaa new-model\nclock timezone\
+          \ KST 9 0\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\nno ip domain lookup\n!\n\
+          !\n!\nlogin on-success log\n!\n!\nsubscriber templating\n!\n!\n!\ncrypto\
+          \ pki trustpoint SLA-TrustPoint\n enrollment pkcs12\n revocation-check crl\n\
+          \ hash sha512\n!\n!\ncrypto pki certificate chain SLA-TrustPoint\n certificate\
+          \ ca 01\n  30820321 30820209 A0030201 02020101 300D0609 2A864886 F70D0101\
+          \ 0B050030\n  32310E30 0C060355 040A1305 43697363 6F312030 1E060355 04031317\
+          \ 43697363\n  6F204C69 63656E73 696E6720 526F6F74 20434130 1E170D31 33303533\
+          \ 30313934\n  3834375A 170D3338 30353330 31393438 34375A30 32310E30 0C060355\
+          \ 040A1305\n  43697363 6F312030 1E060355 04031317 43697363 6F204C69 63656E73\
+          \ 696E6720\n  526F6F74 20434130 82012230 0D06092A 864886F7 0D010101 05000382\
+          \ 010F0030\n  82010A02 82010100 A6BCBD96 131E05F7 145EA72C 2CD686E6 17222EA1\
+          \ F1EFF64D\n  CBB4C798 212AA147 C655D8D7 9471380D 8711441E 1AAF071A 9CAE6388\
+          \ 8A38E520\n  1C394D78 462EF239 C659F715 B98C0A59 5BBB5CBD 0CFEBEA3 700A8BF7\
+          \ D8F256EE\n  4AA4E80D DB6FD1C9 60B1FD18 FFC69C96 6FA68957 A2617DE7 104FDC5F\
+          \ EA2956AC\n  7390A3EB 2B5436AD C847A2C5 DAB553EB 69A9A535 58E9F3E3 C0BD23CF\
+          \ 58BD7188\n  68E69491 20F320E7 948E71D7 AE3BCC84 F10684C7 4BC8E00F 539BA42B\
+          \ 42C68BB7\n  C7479096 B4CB2D62 EA2F505D C7B062A4 6811D95B E8250FC4 5D5D5FB8\
+          \ 8F27D191\n  C55F0D76 61F9A4CD 3D992327 A8BB03BD 4E6D7069 7CBADF8B DF5F4368\
+          \ 95135E44\n  DFC7C6CF 04DD7FD1 02030100 01A34230 40300E06 03551D0F 0101FF04\
+          \ 04030201\n  06300F06 03551D13 0101FF04 05300301 01FF301D 0603551D 0E041604\
+          \ 1449DC85\n  4B3D31E5 1B3E6A17 606AF333 3D3B4C73 E8300D06 092A8648 86F70D01\
+          \ 010B0500\n  03820101 00507F24 D3932A66 86025D9F E838AE5C 6D4DF6B0 49631C78\
+          \ 240DA905\n  604EDCDE FF4FED2B 77FC460E CD636FDB DD44681E 3A5673AB 9093D3B1\
+          \ 6C9E3D8B\n  D98987BF E40CBD9E 1AECA0C2 2189BB5C 8FA85686 CD98B646 5575B146\
+          \ 8DFC66A8\n  467A3DF4 4D565700 6ADF0F0D CF835015 3C04FF7C 21E878AC 11BA9CD2\
+          \ 55A9232C\n  7CA7B7E6 C1AF74F6 152E99B7 B1FCF9BB E973DE7F 5BDDEB86 C71E3B49\
+          \ 1765308B\n  5FB0DA06 B92AFE7F 494E8A9E 07B85737 F3A58BE1 1A48A229 C37C1E69\
+          \ 39F08678\n  80DDCD16 D6BACECA EEBC7CF9 8428787B 35202CDC 60E4616A B623CDBD\
+          \ 230E3AFB\n  418616A9 4093E049 4D10AB75 27E86F73 932E35B5 8862FDAE 0275156F\
+          \ 719BB2F0\n  D697DF7F 28\n  \tquit\n!\n!\nlicense udi pid C8000V sn 9QG063M2S9U\n\
+          memory free low-watermark processor 166409\ndiagnostic bootup level minimal\n\
+          !\n!\n!\n!\nredundancy\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\ninterface GigabitEthernet1\n\
+          \ ip address 10.11.11.2 255.255.255.0\n negotiation auto\n!\ninterface GigabitEthernet2\n\
+          \ ip address 10.22.22.2 255.255.255.0\n negotiation auto\n!\ninterface GigabitEthernet3\n\
+          \ no ip address\n shutdown\n negotiation auto\n!\ninterface GigabitEthernet4\n\
+          \ no ip address\n shutdown\n negotiation auto\n!\nrouter bgp 300\n bgp log-neighbor-changes\n\
+          \ neighbor 10.11.11.1 remote-as 100\n neighbor 10.11.11.1 default-originate\n\
+          \ neighbor 10.22.22.1 remote-as 200\n neighbor 10.22.22.1 default-originate\n\
+          !\nip forward-protocol nd\n!\nno ip http server\nip http secure-server\n\
+          ip ssh bulk-mode 131072\n!\n!\n!\ncontrol-plane\n!\n!\nline con 0\n exec-timeout\
+          \ 0 0\n logging synchronous\n stopbits 1\nline aux 0\nline vty 0 4\n exec-timeout\
+          \ 0 0\n login\n transport input ssh\n!\n!\n!\n!\n!\n!\n!\nend"
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n4
+    image_definition: null
+    label: Internet
+    node_definition: cat8000v
+    parameters: {}
+    ram: null
+    tags: []
+    x: 480
+    y: -160
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet1
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet2
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet3
+        mac_address: null
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet4
+        mac_address: null
+        slot: 3
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+          Current configuration : 1510 bytes
+          !
+          ! Last configuration change at 07:59:14 KST Fri Dec 11 2026
+          !
+          version 17.15
+          service timestamps debug datetime msec
+          service timestamps log datetime msec localtime
+          !
+          hostname SW1
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          no logging console
+          no aaa new-model
+          !
+          !
+          !
+          clock timezone KST 9 0
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          ip audit notify log
+          ip audit po max-events 100
+          no ip domain lookup
+          ip domain name lab.local
+          ip cef
+          login on-success log
+          no ipv6 cef
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          memory free low-watermark processor 79593
+          !
+          !
+          spanning-tree mode rapid-pvst
+          spanning-tree extend system-id
+          !
+          username <user> privilege 15 secret <password>
+          !
+          vlan internal allocation policy ascending
+          !
+          !
+          !
+          !
+          !
+          interface Ethernet0/0
+           switchport access vlan 10
+           switchport mode access
+          !
+          interface Ethernet0/1
+           switchport access vlan 10
+           switchport mode access
+          !
+          interface Ethernet0/2
+           switchport access vlan 10
+           switchport mode access
+          !
+          interface Ethernet0/3
+           switchport access vlan 10
+           switchport mode access
+          !
+          interface Vlan10
+           ip address 192.168.10.250 255.255.255.0
+          !
+          ip default-gateway 192.168.10.254
+          ip forward-protocol nd
+          !
+          !
+          ip http server
+          ip http secure-server
+          ip ssh bulk-mode 131072
+          !
+          ip access-list standard NMS-ONLY
+           10 permit 192.168.10.20
+          !
+          no logging btrace
+          logging host 192.168.10.20
+          snmp-server community <community> RO NMS-ONLY
+          !
+          !
+          !
+          control-plane
+          !
+          !
+          !
+          line con 0
+           exec-timeout 0 0
+           logging synchronous
+          line aux 0
+          line vty 0 4
+           exec-timeout 0 0
+           login local
+           transport input ssh
+          !
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n5
+    image_definition: null
+    label: SW1
+    node_definition: ioll2-xe
+    parameters: {}
+    ram: null
+    tags: []
+    x: -200
+    y: -160
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: Ethernet0/0
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: Ethernet0/1
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: Ethernet0/2
+        mac_address: null
+        slot: 2
+        type: physical
+      - id: i4
+        label: Ethernet0/3
+        mac_address: null
+        slot: 3
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: default
+        content: bridge1
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n6
+    image_definition: null
+    label: PC1
+    node_definition: external_connector
+    parameters: {}
+    ram: null
+    tags: []
+    x: -360
+    y: -280
+    interfaces:
+      - id: i0
+        label: port
+        mac_address: null
+        slot: 0
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: default
+        content: bridge2
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n7
+    image_definition: null
+    label: NMS
+    node_definition: external_connector
+    parameters: {}
+    ram: null
+    tags: []
+    x: -360
+    y: -40
+    interfaces:
+      - id: i0
+        label: port
+        mac_address: null
+        slot: 0
+        type: physical
+links:
+  - id: l0
+    n1: n6
+    n2: n5
+    i1: i0
+    i2: i1
+    conditioning: {}
+    label: PC1-port<->SW1-Ethernet0/0
+  - id: l1
+    n1: n7
+    n2: n5
+    i1: i0
+    i2: i2
+    conditioning: {}
+    label: NMS-port<->SW1-Ethernet0/1
+  - id: l2
+    n1: n5
+    n2: n0
+    i1: i3
+    i2: i1
+    conditioning: {}
+    label: SW1-Ethernet0/2<->R1-GigabitEthernet1
+  - id: l3
+    n1: n5
+    n2: n1
+    i1: i4
+    i2: i1
+    conditioning: {}
+    label: SW1-Ethernet0/3<->R2-GigabitEthernet1
+  - id: l4
+    n1: n2
+    n2: n4
+    i1: i2
+    i2: i1
+    conditioning: {}
+    label: ISP1-GigabitEthernet2<->Internet-GigabitEthernet1
+  - id: l5
+    n1: n3
+    n2: n4
+    i1: i2
+    i2: i2
+    conditioning: {}
+    label: ISP2-GigabitEthernet2<->Internet-GigabitEthernet2
+  - id: l6
+    n1: n0
+    n2: n2
+    i1: i2
+    i2: i1
+    conditioning: {}
+    label: R1-GigabitEthernet2<->ISP1-GigabitEthernet1
+  - id: l7
+    n1: n1
+    n2: n3
+    i1: i2
+    i2: i1
+    conditioning: {}
+    label: R2-GigabitEthernet2<->ISP2-GigabitEthernet1
+lab:
+  description: ''
+  notes: ''
+  title: Resilient-Edge-Lab
+  version: 0.3.0
