@@ -9,4 +9,12 @@ network:
       routes:
         - to: default
           via: 192.168.10.254
+          metric: 200
+    ens37:
+      addresses: [192.168.11.20/24]
+      routes:
+        - to: default
+          via: 192.168.11.2
+      nameservers:
+        addresses: [192.168.11.2, 8.8.8.8]
   version: 2
