@@ -1,0 +1,12 @@
+# /etc/netplan/00-installer-config.yaml
+network:
+  ethernets:
+    ens33:
+      match:
+        macaddress: 00:0c:29:4e:42:d9
+      set-name: ens33
+      addresses: [192.168.10.10/24]
+      routes:
+        - to: default
+          via: 192.168.10.254
+  version: 2
